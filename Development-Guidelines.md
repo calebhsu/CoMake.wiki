@@ -1,9 +1,46 @@
 The following is a set of guidelines for development purposes.
 
 ## Installation
+   1. Install [Git](https://git-scm.com/) and [NodeJS](https://nodejs.org/en/)
+   2. After cloning, install dependencies
 
-## Development
+      ```
+      $ npm install
+      ```
+   3. Run development server
+
+      ```
+      $ npm start
+      ```
 
 ## Testing
 
 ## Pushing
+   1. Review your own code!
+      - [ ] console.logs
+      - [ ] unused variables
+   2. Check changes out on new branch
+
+      ```
+      $ git checkout -b yourBranchName
+      ```
+   3. Merge with dev branch
+
+      ```
+      $ git checkout dev
+      $ git pull                                                               // get latest changes
+      $ git checkout yourBranchName
+      $ git merge dev                                                          // I think this will work, just guessing
+      ```
+      * fix any merge conflicts
+   4. Run tests
+   5. If tests pass, push to new remote branch
+
+      ```
+      $ git push origin yourBranchName
+      ```
+   6. Open new pull request
+      * Assign file owner to it
+      * Make sure it's on the `dev` branch
+      * Fix things if tests aren't passing -- visit the [CoMake TravisCI page](https://travis-ci.org/calebhsu/CoMake) for more details
+       
