@@ -34,7 +34,16 @@ The following is a set of guidelines for development purposes.
       ```
       * fix any merge conflicts
    4. Run tests
-   5. If tests pass, push to new remote branch
+
+      ```
+      $ npm test
+      ```
+      * if they pass, run the linter
+
+      ```
+      $ placeholder for however you run it
+      ```
+   5. Push to new remote branch
 
       ```
       $ git push origin yourBranchName
