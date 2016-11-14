@@ -38,7 +38,7 @@ The following is a set of guidelines for development purposes.
       ```
       $ npm test
       ```
-      * if they pass, run the linter
+   5. Run the linter
 
       ```
       $ placeholder for however you run it
