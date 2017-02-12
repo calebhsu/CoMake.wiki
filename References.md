@@ -8,6 +8,7 @@
 - MDN js documentation
 - npm documentation 
 - https://lord.io/blog/2014/travis-multiple-subdirs/
+- winston logger documentation
 
 Stack Overflow posts:
 - http://stackoverflow.com/questions/38816519/how-to-retrieve-desired-json-object-from-firebase-database-in-json-formate-using
