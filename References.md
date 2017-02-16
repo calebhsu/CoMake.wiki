@@ -11,6 +11,7 @@
 - winston logger documentation
 - http://tobyho.com/2011/01/28/checking-types-in-javascript/
 - https://scotch.io/tutorials/how-to-deploy-a-node-js-app-to-heroku
+- https://enable-cors.org/server_expressjs.html
 
 Stack Overflow posts:
 - http://stackoverflow.com/questions/38816519/how-to-retrieve-desired-json-object-from-firebase-database-in-json-formate-using
