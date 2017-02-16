@@ -22,3 +22,4 @@ Stack Overflow posts:
 - http://stackoverflow.com/questions/21022705/how-to-get-synchonous-data-in-firebase
 - http://stackoverflow.com/questions/30626030/can-you-force-a-react-component-to-rerender-without-calling-setstate
 - http://tobyho.com/2011/01/28/checking-types-in-javascript/
+- https://scotch.io/tutorials/how-to-deploy-a-node-js-app-to-heroku
