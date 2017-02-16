@@ -9,6 +9,8 @@
 - npm documentation 
 - https://lord.io/blog/2014/travis-multiple-subdirs/
 - winston logger documentation
+- http://tobyho.com/2011/01/28/checking-types-in-javascript/
+- https://scotch.io/tutorials/how-to-deploy-a-node-js-app-to-heroku
 
 Stack Overflow posts:
 - http://stackoverflow.com/questions/38816519/how-to-retrieve-desired-json-object-from-firebase-database-in-json-formate-using
@@ -21,5 +23,4 @@ Stack Overflow posts:
 - http://stackoverflow.com/questions/38816519/how-to-retrieve-desired-json-object-from-firebase-database-in-json-formate-using
 - http://stackoverflow.com/questions/21022705/how-to-get-synchonous-data-in-firebase
 - http://stackoverflow.com/questions/30626030/can-you-force-a-react-component-to-rerender-without-calling-setstate
-- http://tobyho.com/2011/01/28/checking-types-in-javascript/
-- https://scotch.io/tutorials/how-to-deploy-a-node-js-app-to-heroku
+- http://stackoverflow.com/questions/15693192/heroku-node-js-error-web-process-failed-to-bind-to-port-within-60-seconds-of
