@@ -21,3 +21,4 @@ Stack Overflow posts:
 - http://stackoverflow.com/questions/38816519/how-to-retrieve-desired-json-object-from-firebase-database-in-json-formate-using
 - http://stackoverflow.com/questions/21022705/how-to-get-synchonous-data-in-firebase
 - http://stackoverflow.com/questions/30626030/can-you-force-a-react-component-to-rerender-without-calling-setstate
+- http://tobyho.com/2011/01/28/checking-types-in-javascript/
