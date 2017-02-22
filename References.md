@@ -14,6 +14,7 @@
 - https://enable-cors.org/server_expressjs.html
 - http://stackoverflow.com/questions/24433099/how-to-disable-withcredentials-in-http-header-with-node-js-and-request-package
 - http://stackoverflow.com/questions/11925593/node-js-setencoding-issue
+- http://regexr.com/
 
 Stack Overflow posts:
 - http://stackoverflow.com/questions/38816519/how-to-retrieve-desired-json-object-from-firebase-database-in-json-formate-using
