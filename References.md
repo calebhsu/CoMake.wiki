@@ -16,6 +16,7 @@
 - http://stackoverflow.com/questions/11925593/node-js-setencoding-issue
 - http://regexr.com/
 - redux-persist and redux-action-buffer documentation
+- Material UI documentation
 
 Stack Overflow posts:
 - http://stackoverflow.com/questions/38816519/how-to-retrieve-desired-json-object-from-firebase-database-in-json-formate-using
