@@ -58,7 +58,12 @@ All tests are located in the __tests__ folder. They can be checked after pushing
       ```
       $ npm run build
       ```
-   3. Deploy to Firebase [site](https://comake-95cb7.firebaseapp.com)
+      This part can take **up to 9 minutes**, so don't worry if the build hangs in the console.
+   3. Test build locally at localhost:5000
+      ```
+      $ firebase serve
+      ```
+   4. Deploy to Firebase [site](https://comake-95cb7.firebaseapp.com)
       ```
       $ firebase deploy
       ```
