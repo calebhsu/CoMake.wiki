@@ -1,1 +1,1 @@
-Our user guide can be found at [here](https://calebhsu.gitbooks.io/comake/content/).
+Our user guide can be found [here](https://calebhsu.gitbooks.io/comake/content/).
