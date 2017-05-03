@@ -1,0 +1,1 @@
+Our user guide can be found at [here[(https://calebhsu.gitbooks.io/comake/content/)
